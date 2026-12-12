@@ -1,129 +1,127 @@
 {
+  "_note": "Queue of card topics. The next card uses the first slot without 'sent'. Claude adds new slots when the queue runs out.",
   "slots": [
     {
-      "date": "2026-10-07",
+      "track": "Foundations",
       "topic": "Governance vs management vs compliance (the G, R and C of GRC)",
-      "track": "Foundations"
+      "sent": "2026-10-07"
     },
     {
-      "date": "2026-10-08",
+      "track": "COBIT 2019",
       "topic": "COBIT 2019 on one page: 5 domains, 40 objectives",
-      "track": "COBIT 2019"
+      "sent": "2026-10-08"
     },
     {
-      "date": "2026-10-09",
+      "track": "COBIT 2019",
       "topic": "Design factors and focus areas: how COBIT gets tailored",
-      "track": "COBIT 2019"
+      "sent": "2026-10-09"
     },
     {
-      "date": "2026-10-12",
+      "track": "CGEIT",
       "topic": "CGEIT Domain 1: Governance of Enterprise IT",
-      "track": "CGEIT"
+      "sent": "2026-10-12"
     },
     {
-      "date": "2026-10-13",
+      "track": "CGEIT",
       "topic": "CGEIT Domain 2: IT Resources",
-      "track": "CGEIT"
+      "sent": "2026-10-13"
     },
     {
-      "date": "2026-10-14",
+      "track": "CGEIT",
       "topic": "CGEIT Domain 3: Benefits Realization",
-      "track": "CGEIT"
+      "sent": "2026-10-14"
     },
     {
-      "date": "2026-10-15",
+      "track": "CGEIT",
       "topic": "CGEIT Domain 4: Risk Optimization",
-      "track": "CGEIT"
+      "sent": "2026-10-15"
     },
     {
-      "date": "2026-10-16",
+      "track": "TM Forum",
       "topic": "The TM Forum map: eTOM, SID, ODA, Open APIs",
-      "track": "TM Forum"
+      "sent": "2026-10-16"
     },
     {
-      "date": "2026-10-19",
+      "track": "TM Forum",
       "topic": "eTOM in depth: where network operations processes live",
-      "track": "TM Forum"
+      "sent": "2026-10-19"
     },
     {
-      "date": "2026-10-20",
+      "track": "TM Forum",
       "topic": "ODA (Open Digital Architecture) and how TM Forum handles governance",
-      "track": "TM Forum"
+      "sent": "2026-10-20"
     },
     {
-      "date": "2026-10-21",
+      "track": "Cybersecurity",
       "topic": "NIST CSF 2.0 and its new Govern function",
-      "track": "Cybersecurity"
+      "sent": "2026-10-21"
     },
     {
-      "date": "2026-10-22",
+      "track": "Cybersecurity",
       "topic": "ISO/IEC 27001, 27011 and telecom-specific security",
-      "track": "Cybersecurity"
+      "sent": "2026-10-22"
     },
     {
-      "date": "2026-10-23",
-      "topic": "Indonesian rules that shape IT governance at a listed SOE",
-      "track": "Indonesia"
+      "track": "Indonesia",
+      "topic": "Indonesian rules that shape IT governance at a listed SOE"
     },
     {
-      "date": "2026-10-26",
+      "track": "Unified framework",
       "topic": "Crosswalks: how frameworks get mapped to each other",
-      "track": "Unified framework"
+      "sent": "2026-10-26"
     },
     {
-      "date": "2026-10-27",
+      "track": "Unified framework",
       "topic": "Prior art: has anyone unified IT, network and cyber governance?",
-      "track": "Unified framework"
+      "sent": "2026-10-27"
     },
     {
-      "date": "2026-10-28",
+      "track": "Unified framework",
       "topic": "Capability and maturity levels for a network governance model",
-      "track": "Unified framework"
+      "sent": "2026-10-28"
     },
     {
-      "date": "2026-10-29",
+      "track": "Change",
       "topic": "Why governance frameworks get rejected, and how they win adoption",
-      "track": "Change"
+      "sent": "2026-10-29"
     },
     {
-      "date": "2026-10-30",
+      "track": "Change",
       "topic": "Your first 90 days as Mgr Network Governance",
-      "track": "Change"
+      "sent": "2026-10-30"
     },
     {
-      "date": "2026-11-02",
+      "track": "Autonomous Networks",
       "topic": "TM Forum Autonomous Networks: levels L0 to L5 and what changes at each",
-      "track": "Autonomous Networks"
+      "sent": "2026-11-02"
     },
     {
-      "date": "2026-11-03",
+      "track": "Autonomous Networks",
       "topic": "Closed loops and intent-based networking: what exactly is being governed",
-      "track": "Autonomous Networks"
+      "sent": "2026-11-03"
     },
     {
-      "date": "2026-11-04",
+      "track": "Autonomous Networks",
       "topic": "Who is accountable when the network decides? Decision rights and human-in-the-loop guardrails",
-      "track": "Autonomous Networks"
+      "sent": "2026-11-04"
     },
     {
-      "date": "2026-11-05",
+      "track": "Autonomous Networks",
       "topic": "AI governance standards applied to networks: NIST AI RMF and ISO/IEC 42001",
-      "track": "Autonomous Networks"
+      "sent": "2026-11-05"
     },
     {
-      "date": "2026-11-06",
+      "track": "Autonomous Networks",
       "topic": "Measuring autonomy: AN maturity assessments, KPIs and audit evidence",
-      "track": "Autonomous Networks"
+      "sent": "2026-11-06"
     },
     {
-      "date": "2026-11-09",
-      "topic": "Autonomous network roadmaps: leading operators and Indonesia / Telkom Group",
-      "track": "Autonomous Networks"
+      "track": "Autonomous Networks",
+      "topic": "Autonomous network roadmaps: leading operators worldwide and in Indonesia"
     },
     {
-      "date": "2026-11-10",
-      "topic": "Putting autonomous networks into the unified framework: controls, policies and a first pilot",
-      "track": "Autonomous Networks"
+      "track": "Autonomous Networks",
+      "topic": "Putting autonomous networks into the unified framework: controls, policies and a first pilot"
     }
   ]
 }
